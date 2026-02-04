@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>С ДР 🎉</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap" aria-label="Поздравление">
+    <section class="card">
+      <div class="photo">
+        <img src="danya.jpg" alt="Именинник" />
+        <div class="badge" title="Да, это официально">🎂</div>
+      </div>
+
+      <div class="text">
+        <h1>
+          С Днём рождения, Легенда принимающая роды вантузом!<span id="name"></span>!
+        </h1>
+
+        <p class="lead">
+          Желаю тебе денег столько, чтобы калькулятор показывал «Error»,  
+          и удачи такой, чтобы даже Wi-Fi ловил в метро.
+        </p>
+
+        <p class="small">
+          (В этой странице спрятано <b id="counter">0</b> приколов.  
+          Подсказка: <span class="hint">клавиши, клики, наведение, скролл и… консоль 👀</span>)
+        </p>
+
+        <div class="actions">
+          <button id="btnConfetti" type="button">Сделать праздник</button>
+          <button id="btnToast" type="button" class="ghost">Тост (секретный)</button>
+        </div>
+
+        <div class="quest">
+  <div class="quest-top">
+    <div class="quest-title">Квест: найди все приколы</div>
+    <div class="quest-stats">
+      Найдено: <b id="foundCount">0</b>/<b id="totalCount">0</b>
+      · Осталось: <b id="leftCount">0</b>
+    </div>
+  </div>
+
+  <div class="progress" aria-label="Прогресс">
+    <div id="progressBar" class="progress-bar"></div>
+  </div>
+
+  <div class="quest-actions">
+    <button id="btnHint" type="button" class="ghost">Дай подсказку</button>
+    <button id="btnMapToggle" type="button" class="ghost">Карта приколов</button>
+  </div>
+
+  <div id="hintBox" class="hintbox" aria-live="polite"></div>
+
+  <div id="mapPanel" class="map" hidden>
+    <div class="map-head">
+      <span>Карта (наводки)</span>
+      <button id="btnMapClose" type="button" class="ghost smallbtn">Закрыть</button>
+    </div>
+
+    <ul id="mapList" class="map-list"></ul>
+  </div>
+
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+        <details class="notes">
+          <summary>Официальное пожелание (скучное)</summary>
+          <p>
+            Здоровья, радости, успехов и чтобы всё получалось.  
+            (Ладно, это прикол, скучного тут почти нет.)
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© Комитет по шуткам и тёплым поздравлениям</span>
+      <span class="dot" title="не трогай">•</span>
+      <span id="status">готов к розыгрышам</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
